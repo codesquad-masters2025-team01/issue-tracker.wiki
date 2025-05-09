@@ -1,4 +1,4 @@
-## 📌 [팀 백그리운드 룰]()
+## 📌 [팀 백그리운드 룰](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%8C-%ED%8C%80-%EB%B0%B1%EA%B7%B8%EB%A6%AC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
 
 <br/>
 
