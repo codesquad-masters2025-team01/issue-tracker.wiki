@@ -2,11 +2,11 @@
 
 ### 📝 [FE 백로그(해야할 일) 작성](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%9D-FE-%EB%B0%B1%EB%A1%9C%EA%B7%B8(%ED%95%B4%EC%95%BC%ED%95%A0-%EC%9D%BC)-%EC%9E%91%EC%84%B1)
 
-- 애자일(특히 스크럼)에서 사용되는 <strong>에픽(Epic) – 스토리(Story) – 테스크(Task)</strong> 단위로 작성하였다.
+- 애자일(특히 스크럼)에서 사용되는 <strong>에픽(Epic) – 스토리(Story) – 테스크(Task)</strong> 단위로 작성하였습니다.
 
-- 에픽(Epic)은 도메인 단위로 작성하는 것이 정석이나, FE 기준에서 화면 단위로 작업하는 것이 편해서 <strong>에픽(Epic)을 화면 단위로 작성</strong>하기로 결정하였다.
+- 에픽(Epic)은 도메인 단위로 작성하는 것이 정석이나, FE 기준에서 화면 단위로 작업하는 것이 편해서 <strong>에픽(Epic)을 화면 단위로 작성</strong>하기로 결정했습니다.
 
-- 프론트엔드와 백엔드의 Task 작성은 회의 결과 각자 따로 진행하기로 결정했다.
+- 프론트엔드와 백엔드의 Task 작성은 회의 결과 각자 따로 진행하기로 결정했습니다.
 
 <br/>
 
