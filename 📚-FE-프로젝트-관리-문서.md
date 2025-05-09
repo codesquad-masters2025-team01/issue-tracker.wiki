@@ -1,6 +1,6 @@
 ## 📁 프로젝트 설계도
 
-### 📝 [FE 백로그(해야할 일) 작성]()
+### 📝 [FE 백로그(해야할 일) 작성](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%9D-FE-%EB%B0%B1%EB%A1%9C%EA%B7%B8(%ED%95%B4%EC%95%BC%ED%95%A0-%EC%9D%BC)-%EC%9E%91%EC%84%B1)
 
 - 애자일(특히 스크럼)에서 사용되는 <strong>에픽(Epic) – 스토리(Story) – 테스크(Task)</strong> 단위로 작성하였다.
 
