@@ -1,6 +1,6 @@
 ## 📁 프로젝트 설계도
 
-### 📝 [FE 백로그(해야할 일) 작성](https://github.com/SangYoonLee1231/fe-bye2money/wiki/%F0%9F%93%9D-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EB%B0%B1%EB%A1%9C%EA%B7%B8(%ED%95%B4%EC%95%BC%ED%95%A0-%EC%9D%BC)-%EC%9E%91%EC%84%B1)
+### 📝 [FE 백로그(해야할 일) 작성]()
 
 - 애자일(특히 스크럼)에서 사용되는 <strong>에픽(Epic) – 스토리(Story) – 테스크(Task)</strong> 단위로 작성하였다.
 
@@ -10,7 +10,7 @@
 
 <br/>
 
-### API 명세서 및 JSON 구조 작성
+### 📝 [API 명세서 및 JSON 구조 작성]()
 
 - 백엔드 팀원과 협의하여 작성한 API 명세서와 JSON 구조를 확인할 수 있도록 정리해두었습니다.
 
