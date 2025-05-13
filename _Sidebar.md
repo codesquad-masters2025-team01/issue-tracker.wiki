@@ -1,0 +1,9 @@
+### 📌 [팀 백그리운드 룰](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%8C-%ED%8C%80-%EB%B0%B1%EA%B7%B8%EB%A6%AC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
+
+### 📑 데일리 스크럼 및 회의록
+
+- 
+
+### 📚 [FE 프로젝트 관리 문서](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%9A-FE-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC-%EB%AC%B8%EC%84%9C)
+
+<br/>
