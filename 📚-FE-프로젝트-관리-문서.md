@@ -16,7 +16,7 @@
 
 <br/>
 
-## 🖋️ [학습 일지 (고민과 해결)]()
+## 🖋️ [학습 일지 (고민과 해결)](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%96%8B%EF%B8%8F-%ED%95%99%EC%8A%B5-%EC%9D%BC%EC%A7%80-(%EA%B3%A0%EB%AF%BC%EA%B3%BC-%ED%95%B4%EA%B2%B0))
 
 - 프로젝트를 진행했던 고민과 해결 과정을 기록해두었습니다.
 
