@@ -119,6 +119,11 @@ _2025‑05‑14 기준 · Emotion v11 · Next.js 14_
 
 @emotion/style를 사용하는 곳에 'use client'를 상단에 추가하여 Client Component로 지정해주면 된다.
 
+>“styled를 import한다 = 그 파일에서 React Context가 즉시 필요하다”  
+>따라서 서버에서 실행될 가능성이 있는 파일이라면 'use client' 없이 @emotion/styled를 사용하면 오류가 납니다.  
+>Client 경계를 명확히 나누고 필요한 곳에만 'use client'를 추가하는 것이 베스트  
+
+- 개인 소감: NextJS와 Emotion은 서로 그리 어울리진 않은 것 같다..
 
 <br/>
 
