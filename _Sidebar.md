@@ -6,4 +6,6 @@
 
 ### 📚 [FE 프로젝트 관리 문서](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%9A-FE-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC-%EB%AC%B8%EC%84%9C)
 
+#### 🖋️ [FE 학습 일지 (고민과 해결)](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%96%8B%EF%B8%8F-%ED%95%99%EC%8A%B5-%EC%9D%BC%EC%A7%80-(%EA%B3%A0%EB%AF%BC%EA%B3%BC-%ED%95%B4%EA%B2%B0))
+
 <br/>
