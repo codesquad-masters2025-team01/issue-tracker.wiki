@@ -4,6 +4,7 @@
 
 ## 📑 데일리 스크럼 및 회의록
 
+- [250508 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250508-1%EC%A1%B0-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [250513 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250513-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 <br/>
