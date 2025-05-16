@@ -6,6 +6,8 @@
 - [250513 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250513-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [250514 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250514-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [250515 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250515-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [250516 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250516-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+
 
 ### 📚 [FE 프로젝트 관리 문서](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%9A-FE-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B4%80%EB%A6%AC-%EB%AC%B8%EC%84%9C)
 
