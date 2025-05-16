@@ -8,6 +8,7 @@
 - [250513 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250513-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [250514 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250514-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 - [250515 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250515-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [250516 데일리 스크럼](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/250516-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
 <br/>
 
