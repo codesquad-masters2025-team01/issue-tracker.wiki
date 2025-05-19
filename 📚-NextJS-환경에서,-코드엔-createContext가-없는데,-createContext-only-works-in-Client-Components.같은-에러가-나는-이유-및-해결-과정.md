@@ -1,5 +1,3 @@
-## 📚 제목
-
 ### **🤔 고민 상황**
 
 - 초기 세팅을 얼추 마무리하고 앱을 돌려봤는데, createContext only works in Client Components.같은 에러가 난다.
