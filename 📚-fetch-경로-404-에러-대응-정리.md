@@ -1,6 +1,7 @@
 ### **🤔 고민 상황**
 
 - Next.js (또는 CRA) 프로젝트에서 `useEffect` 안의 `fetch` 호출로 mock 데이터를 가져오려 했지만, 404 Not Found 에러가 발생함.
+- 가져오려는 mock 데이터 issueMockData.json가 위치한 경로는 `/frontend/public/mockDatas/issueMockData.json`
 
 ```ts
 // src/app/issues/page.tsx
