@@ -25,6 +25,7 @@
 ## ⚠️ ERROR Note & 고민 기록
 
 - <a href="https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%9A-NextJS-%ED%99%98%EA%B2%BD%EC%97%90%EC%84%9C,-%EC%BD%94%EB%93%9C%EC%97%94-createContext%EA%B0%80-%EC%97%86%EB%8A%94%EB%8D%B0,-createContext-only-works-in-Client-Components.%EA%B0%99%EC%9D%80-%EC%97%90%EB%9F%AC%EA%B0%80-%EB%82%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-%EB%B0%8F-%ED%95%B4%EA%B2%B0-%EA%B3%BC%EC%A0%95">📚 NextJS 환경에서, 코드엔 createContext가 없는데, createContext only works in Client Components.같은 에러가 나는 이유 및 해결 과정</a>
+- [📚 hydration mismatch 대응 정리](https://github.com/codesquad-masters2025-team01/issue-tracker/wiki/%F0%9F%93%9A-hydration-mismatch-%EB%8C%80%EC%9D%91-%EC%A0%95%EB%A6%AC)
 
 <!-- * [📚 ]() -->
 
