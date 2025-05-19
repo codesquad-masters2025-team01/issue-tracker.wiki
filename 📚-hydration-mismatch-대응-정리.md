@@ -46,7 +46,14 @@ Error: A tree hydrated but some attributes of the server rendered HTML didn't ma
 
 ### ✅ 해결 방법: 
 
-- **`<body suppressHydrationWarning>` 속성 추가**  
+1. **ColorZilla 확장 기능 사용 중지**  
+  -  브라우저 확장 관리자에서 ColorZilla를 비활성화  
+  - 페이지 새로고침 후 `<body>`에 더 이상 `cz-shortcut-listen="true"` 속성이 붙지 않는지 확인  
+  - hydration mismatch 경고가 사라졌다면 해결 완료  
+
+<br/>
+
+2. **`<body suppressHydrationWarning>` 속성 추가**  
   ```tsx
   // src/app/layout.tsx
   export default function RootLayout({ children }) {
